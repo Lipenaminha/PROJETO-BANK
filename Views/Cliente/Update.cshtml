@@ -1,0 +1,21 @@
+@model ProjetoBanco.Models.Cliente
+
+<h2>Editar Cliente</h2>
+
+<form method="post" action="/Cliente/Create">
+    <input type="hidden" name="Id" value="@Model.Id" />
+
+    <label>Nome:</label>
+    <input type="text" name="Nome" value="@Model.Nome" />
+
+    <label>Sobrenome:</label>
+    <input type="text" name="Sobrenome" value="@Model.Sobrenome" />
+
+    <label>Data de Nascimento:</label>
+    <input type="date" name="DataNascimento" value="@Model.DataNascimento.ToString("yyyy-MM-dd")" />
+
+    <label>CPF:</label>
+    <input type="text" name="Cpf" value="@Model.Cpf" />
+
+    <button type="submit">Salvar</button>
+</form>

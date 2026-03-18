@@ -1,0 +1,62 @@
+@model List<ProjetoBanco.Models.Cliente>
+
+<h2 style="margin-bottom:20px;">Lista de Clientes</h2>
+
+<a href="/Cliente/Create" class="btn">+ Novo Cliente</a>
+
+<br /><br />
+
+<table style="width:100%; border-collapse:collapse; background:white; border-radius:10px; overflow:hidden;">
+    
+    <thead style="background:#1b263b; color:white;">
+        <tr>
+            <th style="padding:12px;">ID</th>
+            <th style="padding:12px;">Nome</th>
+            <th style="padding:12px;">Ações</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        @foreach (var cliente in Model)
+        {
+            <tr style="text-align:center; border-bottom:1px solid #ddd;">
+                <td style="padding:10px;">@cliente.Id</td>
+                <td style="padding:10px;">@cliente.Nome</td>
+
+                <td style="padding:10px;">
+                    
+                    <a href="/Cliente/Update/@cliente.Id" 
+                       style="background:#0077b6; color:white; padding:6px 10px; border-radius:6px; text-decoration:none;">
+                        Editar
+                    </a>
+
+                    <a href="/Cliente/Delete/@cliente.Id" 
+                       style="background:#e63946; color:white; padding:6px 10px; border-radius:6px; text-decoration:none; margin-left:5px;">
+                        Excluir
+                    </a>
+
+                </td>
+            </tr>
+        }
+    </tbody>
+
+</table>
+<hr />
+
+<h2>Criar Cliente</h2>
+
+<form method="post" action="/Cliente/Create">
+    <label>Nome:</label>
+    <input type="text" name="Nome" required />
+
+    <label>Sobrenome:</label>
+    <input type="text" name="Sobrenome" required />
+
+    <label>Data de Nascimento:</label>
+    <input type="date" name="DataNascimento" required />
+
+    <label>CPF:</label>
+    <input type="text" name="Cpf" required />
+
+    <button type="submit">Salvar</button>
+</form>

@@ -1,0 +1,23 @@
+@model ProjetoBanco.Models.Conta
+
+<h2>Editar Conta</h2>
+
+<form action="/Conta/Update/@Model.Id" method="post">
+    <input type="hidden" name="_method" value="PUT" />
+
+    <label>ID:</label>
+    <input type="number" name="Id" value="@Model.Id" readonly />
+    <br />
+
+    <label>Saldo:</label>
+    <input type="number" step="0.01" name="Saldo" value="@Model.Saldo" />
+    <br />
+
+    <label>ClienteId:</label>
+    <input type="number" name="ClienteId" value="@Model.ClienteId" />
+    <br />
+
+    <button type="submit">Atualizar</button>
+</form>
+
+<a href="/Conta">Voltar</a>

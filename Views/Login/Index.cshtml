@@ -1,0 +1,25 @@
+@{
+    ViewData["Title"] = "Login";
+}
+
+<h2>Login</h2>
+
+<form method="post" action="/Login/Login">
+    
+    <div>
+        <label>Email:</label><br />
+        <input type="email" name="Email" required />
+    </div>
+
+    <br />
+
+    <div>
+        <label>Senha:</label><br />
+        <input type="password" name="Senha" required />
+    </div>
+
+    <br />
+
+    <button type="submit">Entrar</button>
+
+</form>

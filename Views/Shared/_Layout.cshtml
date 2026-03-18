@@ -1,0 +1,129 @@
+﻿<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="utf-8" />
+    <title>Banco Digital</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+            background-color: #f4f6f9;
+        }
+
+        /* HEADER */
+        header {
+            background: linear-gradient(135deg, #0d1b2a, #1b263b);
+            color: white;
+            padding: 15px 30px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .logo img {
+            width: 50px;
+            border-radius: 8px;
+        }
+
+        .logo h1 {
+            font-size: 20px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #00b4d8;
+        }
+
+        /* MAIN */
+        main {
+            padding: 40px;
+        }
+
+        /* CARD */
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0px 4px 15px rgba(0,0,0,0.1);
+        }
+
+        /* BUTTON */
+        .btn {
+            background: #0077b6;
+            color: white;
+            padding: 10px 15px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #023e8a;
+        }
+
+        /* INPUT */
+        input {
+            width: 100%;
+            padding: 10px;
+            margin: 8px 0;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+        }
+
+        /* FOOTER */
+        footer {
+            margin-top: 50px;
+            text-align: center;
+            padding: 15px;
+            color: #777;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">
+            <img src="https://tse1.mm.bing.net/th/id/OIP.3C8LxZG82SC0m4EDytA4gQHaEK?pid=Api&P=0&h=180" alt="Banco" />
+            <h1>BANK</h1>
+        </div>
+
+        <nav>
+            <a href="/Conta">Contas</a>
+            <a href="/Cliente">Clientes</a>
+            <a href="/Login">Login</a>
+        </nav>
+    </header>
+
+    <main>
+        <div class="card">
+            @RenderBody()
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2026 Banco Digital - Todos os direitos reservados</p>
+    </footer>
+
+</body>
+</html>
